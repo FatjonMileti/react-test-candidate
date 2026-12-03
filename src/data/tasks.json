@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "title": "Redesign onboarding flow",
+    "category": "Design",
+    "assignedTo": "Alex Morgan",
+    "status": "New",
+    "notes": "<p>Refresh the first-run experience with a shorter, friendlier onboarding sequence. Focus on the three activation steps that matter most.</p>"
+  },
+  {
+    "id": 2,
+    "title": "Audit landing page accessibility",
+    "category": "Development",
+    "assignedTo": "Priya Patel",
+    "status": "New",
+    "notes": "<p>Run an accessibility pass against WCAG 2.2 AA. Check focus order, contrast and screen-reader labels.</p>"
+  },
+  {
+    "id": 3,
+    "title": "Draft Q1 content calendar",
+    "category": "Marketing",
+    "assignedTo": "Sofia Rossi",
+    "status": "New",
+    "notes": "<p>Map one flagship article and two product updates per month. <strong>Leave room for launch announcements.</strong></p>"
+  },
+  {
+    "id": 4,
+    "title": "Research competitor pricing",
+    "category": "Research",
+    "assignedTo": "Noah Kim",
+    "status": "New",
+    "notes": "<p>Compare the top five competitors, including annual discounts and enterprise tiers.</p>"
+  },
+  {
+    "id": 5,
+    "title": "Set up analytics events",
+    "category": "Operations",
+    "assignedTo": "Jamie Lee",
+    "status": "New",
+    "notes": "<p>Define a clean event taxonomy for sign-up, task creation and export actions.</p>"
+  },
+  {
+    "id": 6,
+    "title": "Build task table component",
+    "category": "Development",
+    "assignedTo": "Priya Patel",
+    "status": "In Progress",
+    "notes": "<p>Table needs sortable headers, drag handles and a compact status badge. Keep the markup accessible.</p>"
+  },
+  {
+    "id": 7,
+    "title": "Migrate legacy API endpoints",
+    "category": "Development",
+    "assignedTo": "Liam Chen",
+    "status": "In Progress",
+    "notes": "<p>Move the remaining v1 endpoints to v2 and remove the compatibility shim once traffic drops to zero.</p>"
+  },
+  {
+    "id": 8,
+    "title": "Prepare investor update deck",
+    "category": "Operations",
+    "assignedTo": "Alex Morgan",
+    "status": "On Hold",
+    "notes": "<p>Waiting on the final retention numbers from the data team before the narrative can be locked.</p>"
+  },
+  {
+    "id": 9,
+    "title": "Review design system tokens",
+    "category": "Design",
+    "assignedTo": "Sofia Rossi",
+    "status": "On Hold",
+    "notes": "<p>Audit colour, spacing and typography tokens for duplicates. Blocked until the new brand palette is signed off.</p>"
+  },
+  {
+    "id": 10,
+    "title": "Write release notes for v2.4",
+    "category": "Marketing",
+    "assignedTo": "Jamie Lee",
+    "status": "On Hold",
+    "notes": "<p>Draft is ready. Waiting for engineering to confirm the final list of fixes included in the release.</p>"
+  },
+  {
+    "id": 11,
+    "title": "Plan customer interview round",
+    "category": "Research",
+    "assignedTo": "Noah Kim",
+    "status": "On Hold",
+    "notes": "<p>Shortlist eight customers across three segments. Scheduling is paused while the incentive budget is approved.</p>"
+  },
+  {
+    "id": 12,
+    "title": "Update brand photography brief",
+    "category": "Design",
+    "assignedTo": "Sofia Rossi",
+    "status": "On Hold",
+    "notes": "<p>New art direction is drafted but needs examples before sharing with the agency.</p>"
+  },
+  {
+    "id": 13,
+    "title": "Refine mobile navigation",
+    "category": "Design",
+    "assignedTo": "Alex Morgan",
+    "status": "On Hold",
+    "notes": "<p>Explore a bottom tab bar versus a compact drawer. Waiting on the usability test results.</p>"
+  },
+  {
+    "id": 14,
+    "title": "Ship dark mode support",
+    "category": "Development",
+    "assignedTo": "Liam Chen",
+    "status": "Completed",
+    "notes": "<p>Dark mode is live across the dashboard and settings. Remaining email templates will follow next sprint.</p>"
+  },
+  {
+    "id": 15,
+    "title": "Fix login redirect bug",
+    "category": "Development",
+    "assignedTo": "Priya Patel",
+    "status": "Completed",
+    "notes": "<p>Users are now returned to the page they originally requested after signing in.</p>"
+  },
+  {
+    "id": 16,
+    "title": "Publish help center articles",
+    "category": "Marketing",
+    "assignedTo": "Jamie Lee",
+    "status": "Completed",
+    "notes": "<p>Twelve articles published covering account setup, billing and task exports.</p>"
+  },
+  {
+    "id": 17,
+    "title": "Optimize image loading",
+    "category": "Development",
+    "assignedTo": "Liam Chen",
+    "status": "Completed",
+    "notes": "<p>Added responsive image sizes and lazy loading. Largest contentful paint improved by 32%.</p>"
+  },
+  {
+    "id": 18,
+    "title": "Complete security checklist",
+    "category": "Operations",
+    "assignedTo": "Noah Kim",
+    "status": "Completed",
+    "notes": "<p>Dependency audit, secret rotation and access review are all complete.</p>"
+  },
+  {
+    "id": 19,
+    "title": "Launch referral programme",
+    "category": "Marketing",
+    "assignedTo": "Sofia Rossi",
+    "status": "Completed",
+    "notes": "<p>Referral links are live for all customers. First attribution report is scheduled for Monday.</p>"
+  },
+  {
+    "id": 20,
+    "title": "Document deployment pipeline",
+    "category": "Operations",
+    "assignedTo": "Jamie Lee",
+    "status": "Completed",
+    "notes": "<p>Added a runbook for staging, production and rollback procedures.</p>"
+  },
+  {
+    "id": 21,
+    "title": "Clean up unused dependencies",
+    "category": "Development",
+    "assignedTo": "Priya Patel",
+    "status": "Completed",
+    "notes": "<p>Removed six unused packages and reduced the production bundle by 41 kB.</p>"
+  },
+  {
+    "id": 22,
+    "title": "Improve empty states",
+    "category": "Design",
+    "assignedTo": "Alex Morgan",
+    "status": "Completed",
+    "notes": "<p>Every empty state now explains what to do next and includes a relevant primary action.</p>"
+  },
+  {
+    "id": 23,
+    "title": "Add CSV import for contacts",
+    "category": "Development",
+    "assignedTo": "Liam Chen",
+    "status": "Completed",
+    "notes": "<p>Supports column mapping and duplicate detection. Invalid rows are reported in a downloadable summary.</p>"
+  },
+  {
+    "id": 24,
+    "title": "Run usability test sessions",
+    "category": "Research",
+    "assignedTo": "Noah Kim",
+    "status": "Completed",
+    "notes": "<p>Six sessions completed. The team is now triaging the top five friction points.</p>"
+  },
+  {
+    "id": 25,
+    "title": "Archive completed sprint backlog",
+    "category": "Operations",
+    "assignedTo": "Sofia Rossi",
+    "status": "Completed",
+    "notes": "<p>Closed out the previous sprint and moved unfinished work into the next planning board.</p>"
+  }
+]
